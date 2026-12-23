@@ -9,6 +9,13 @@ My solutions for the 10 day JavaScript challenge at Vedam. New tasks come every 
 | 1 | Variables, data types, operators, template literals | [day01.js](Day%2001/day01.js) |
 | 2 | Conditions, logical operators, ternary, switch | [day02.js](Day%2002/day02.js) |
 
+## What surprised me
+
+**Day 2**
+- `5 == "5"` is true. Java won't even compile that, but JS converts the text to a number first.
+- `NaN === NaN` is false, so NaN is not even equal to itself.
+- `Boolean("0")` is true but `Boolean(0)` is false, because "0" is a string that isn't empty.
+
 ## How to run
 
 You need [Node.js](https://nodejs.org) installed.
