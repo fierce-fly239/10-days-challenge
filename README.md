@@ -2,13 +2,14 @@
 
 My solutions for the 10 day JavaScript challenge at Vedam. New tasks come every day and I push that day's file here.
 
-**Progress: 3/10**
+**Progress: 4/10**
 
 | Day | Topic | Code |
 |---|---|---|
 | 1 | Variables, data types, operators, template literals | [day01.js](Day%2001/day01.js) |
 | 2 | Conditions, logical operators, ternary, switch | [day02.js](Day%2002/day02.js) |
 | 3 | Loops, break and continue, nested loops | [day03.js](Day%2003/day03.js) |
+| 4 | Functions, arrow functions, default parameters, scope | [day04.js](Day%2004/day04.js) |
 
 ## What surprised me
 
